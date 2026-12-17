@@ -60,17 +60,9 @@ roomify-booking/
 
 ### Screenshot Website
 
-**Dashboard ROOMIFY**
-
-![Dashboard ROOMIFY](dashboard.jpg)
-
-**Daftar Ruangan**
-
-![Daftar Ruangan](ruangan.jpg)
-
-**Form Peminjaman**
-
-![Form Peminjaman](peminjaman.jpg)
+![Dashboard ROOMIFY](screenshots/dashboard.jpg)
+![Daftar Ruangan](screenshots/ruangan.jpg)
+![Form Peminjaman](screenshots/peminjaman.jpg)
 
 ### Video Tutorial
 Tautan video: (akan ditambahkan setelah video selesai dibuat)
