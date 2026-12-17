@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ROOMIFY - Sistem informasi dan pengajuan peminjaman ruang kelas.">
+  <title>ROOMIFY | Classroom Booking System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#beranda" aria-label="ROOMIFY beranda">
+        <span class="brand-mark"><i class="fa-symbol">R</i></span>
+        <span><strong>ROOMIFY</strong><small>CLASSROOM BOOKING</small></span>
+      </a>
+      <div class="side-label">MENU UTAMA</div>
+      <nav class="side-nav" aria-label="Navigasi utama">
+        <a class="nav-link active" href="#beranda"><span class="nav-icon">⌂</span>Dashboard</a>
+        <a class="nav-link" href="#ruangan"><span class="nav-icon">▦</span>Daftar Ruangan</a>
+        <a class="nav-link" href="#jadwal"><span class="nav-icon">▤</span>Jadwal Ruangan</a>
+        <a class="nav-link" href="#peminjaman"><span class="nav-icon">＋</span>Ajukan Peminjaman</a>
+        <a class="nav-link" href="#data-peminjaman"><span class="nav-icon">☷</span>Data Peminjaman</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="help-card">
+          <span class="help-icon">?</span>
+          <strong>Butuh bantuan?</strong>
+          <p>Hubungi pengelola fasilitas kampus untuk informasi lebih lanjut.</p>
+          <a href="#kontak">Lihat kontak <span>→</span></a>
+        </div>
+        <div class="profile-mini">
+          <div class="avatar">RF</div>
+          <div><strong>ROOMIFY Facility</strong><small>Classroom System</small></div>
+          <span class="profile-dots">•••</span>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Buka navigasi">☰</button>
+        <div class="breadcrumb"><span>Workspace</span><b>/</b><strong id="currentSection">Dashboard</strong></div>
+        <div class="topbar-right"><span class="system-status"><i></i> Sistem aktif</span><div class="top-avatar">RF</div></div>
+      </header>
+
+      <section class="page-section page-view active-view" id="beranda" data-title="Dashboard">
+        <div class="welcome-row">
+          <div>
+            <p class="eyebrow">CLASSROOM MANAGEMENT</p>
+            <h1>Dashboard</h1>
+            <p class="muted">Selamat datang di ROOMIFY. Kelola kebutuhan peminjaman ruang kelas dengan lebih mudah.</p>
+          </div>
+          <a class="button button-dark" href="#peminjaman">＋ Ajukan Peminjaman</a>
+        </div>
+
+        <div class="hero-panel">
+          <div class="hero-copy">
+            <span class="hero-tag">ROOM BOOKING MADE SIMPLE</span>
+            <h2>Temukan ruang yang tepat,<br>atur jadwal dengan mudah.</h2>
+            <p>Lihat informasi ruang, periksa ketersediaan jadwal, dan kirim pengajuan peminjaman dalam satu tempat.</p>
+            <a class="button button-light" href="#ruangan">Jelajahi Ruangan <span>→</span></a>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="art-window"><div class="art-window-top"><i></i><i></i><i></i></div><div class="art-board"></div><div class="art-desk desk-one"></div><div class="art-desk desk-two"></div><div class="art-chair"></div></div>
+            <div class="art-circle"></div>
+          </div>
+        </div>
+
+        <div class="section-heading">
+          <div><p class="eyebrow">OVERVIEW</p><h2>Ringkasan Ruangan</h2></div>
+          <span class="updated-label">Data simulasi</span>
+        </div>
+        <div class="stats-grid">
+          <article class="stat-card"><div class="stat-top"><span>Total Ruangan</span><span class="stat-icon">▦</span></div><strong id="totalRooms">0</strong><small>Ruang terdaftar</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Total Kapasitas</span><span class="stat-icon">♙</span></div><strong id="totalCapacity">0</strong><small>Perkiraan daya tampung</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Pengajuan Tersimpan</span><span class="stat-icon">☷</span></div><strong id="totalBookings">0</strong><small>Data pada browser ini</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Ruangan Tersedia</span><span class="stat-icon">✓</span></div><strong id="availableRooms">0</strong><small>Status informasi ruangan</small></article>
+        </div>
+
+        <div class="content-grid">
+          <article class="panel quick-panel">
+            <div class="panel-heading"><div><p class="eyebrow">QUICK ACCESS</p><h3>Akses cepat</h3></div></div>
+            <div class="quick-links">
+              <a href="#ruangan"><span class="quick-icon">▦</span><span><b>Lihat daftar ruang</b><small>Informasi kapasitas dan fasilitas</small></span><span class="arrow">→</span></a>
+              <a href="#jadwal"><span class="quick-icon">▤</span><span><b>Cek jadwal</b><small>Periksa jadwal pemakaian ruang</small></span><span class="arrow">→</span></a>
+              <a href="#peminjaman"><span class="quick-icon">＋</span><span><b>Buat pengajuan</b><small>Isi formulir peminjaman ruang</small></span><span class="arrow">→</span></a>
+            </div>
+          </article>
+          <article class="panel info-panel">
+            <div class="panel-heading"><div><p class="eyebrow">INFORMASI</p><h3>Alur peminjaman</h3></div><span class="info-badge">3 langkah</span></div>
+            <ol class="steps">
+              <li><span>01</span><div><b>Pilih ruangan</b><small>Sesuaikan kapasitas dan fasilitas dengan kebutuhan.</small></div></li>
+              <li><span>02</span><div><b>Periksa jadwal</b><small>Pastikan tanggal dan jam tidak berbenturan.</small></div></li>
+              <li><span>03</span><div><b>Kirim pengajuan</b><small>Lengkapi formulir dan simpan pengajuan.</small></div></li>
+            </ol>
+          </article>
+        </div>
+      </section>
+
+      <section class="page-section page-view" id="ruangan" data-title="Daftar Ruangan">
+        <div class="section-title-row"><div><p class="eyebrow">ROOM DIRECTORY</p><h2>Daftar Ruangan</h2><p class="muted">Pilih ruang berdasarkan kapasitas dan fasilitas yang dibutuhkan.</p></div><span class="data-source" id="roomLoadStatus">Memuat data ruangan...</span></div>
+        <div class="filter-row">
+          <label class="search-box"><span>⌕</span><input type="search" id="roomSearch" placeholder="Cari nama atau fasilitas ruangan..." aria-label="Cari ruangan"></label>
+          <select id="capacityFilter" aria-label="Filter kapasitas"><option value="all">Semua kapasitas</option><option value="20">Minimal 20 orang</option><option value="40">Minimal 40 orang</option><option value="60">Minimal 60 orang</option></select>
+        </div>
+        <div class="room-grid" id="roomList"><div class="empty-state">Data ruangan sedang dimuat...</div></div>
+      </section>
+
+      <section class="page-section page-view" id="jadwal" data-title="Jadwal Ruangan">
+        <div class="section-title-row"><div><p class="eyebrow">ROOM SCHEDULE</p><h2>Jadwal Ruangan</h2><p class="muted">Contoh jadwal penggunaan ruang. Periksa kembali sebelum mengajukan peminjaman.</p></div></div>
+        <div class="panel schedule-panel">
+          <div class="schedule-toolbar"><div><h3>Jadwal penggunaan</h3><small>Data contoh untuk simulasi pengecekan jadwal.</small></div><label class="date-filter">Pilih tanggal <input type="date" id="scheduleDate"></label></div>
+          <div class="table-wrap"><table><thead><tr><th>Ruangan</th><th>Tanggal</th><th>Waktu</th><th>Kegiatan</th><th>Status</th></tr></thead><tbody id="scheduleTable"><tr><td colspan="5" class="empty-cell">Memuat jadwal...</td></tr></tbody></table></div>
+          <p class="table-note">Catatan: jadwal yang ditampilkan merupakan data simulasi dan dapat disesuaikan dengan data kampus sebenarnya.</p>
+        </div>
+      </section>
+
+      <section class="page-section page-view" id="peminjaman" data-title="Ajukan Peminjaman">
+        <div class="section-title-row"><div><p class="eyebrow">BOOKING REQUEST</p><h2>Formulir Peminjaman</h2><p class="muted">Lengkapi informasi berikut untuk mengajukan penggunaan ruang kelas.</p></div></div>
+        <div class="form-layout">
+          <form class="panel booking-form" id="bookingForm" novalidate>
+            <div class="form-heading"><span class="form-icon">＋</span><div><h3>Detail Pengajuan</h3><p>Kolom bertanda <em>*</em> wajib diisi.</p></div></div>
+            <div class="form-grid">
+              <div class="form-field"><label for="borrowerName">Nama peminjam <em>*</em></label><input type="text" id="borrowerName" placeholder="Masukkan nama lengkap" required><small class="field-error" id="nameError"></small></div>
+              <div class="form-field"><label for="borrowerEmail">Email aktif <em>*</em></label><input type="email" id="borrowerEmail" placeholder="nama@email.com" required><small class="field-error" id="emailError"></small></div>
+              <div class="form-field"><label for="borrowerPhone">Nomor telepon <em>*</em></label><input type="tel" id="borrowerPhone" placeholder="Contoh: 081234567890" required><small class="field-hint">Masukkan 10–13 digit angka, boleh diawali +62.</small><small class="field-error" id="phoneError"></small></div>
+              <div class="form-field"><label for="borrowerRole">Program / unit <em>*</em></label><input type="text" id="borrowerRole" placeholder="Contoh: Sistem Informasi" required><small class="field-error" id="roleError"></small></div>
+              <div class="form-field"><label for="roomSelect">Pilih ruangan <em>*</em></label><select id="roomSelect" required><option value="">Pilih ruangan</option></select><small class="field-error" id="roomError"></small></div>
+              <div class="form-field"><label for="bookingDate">Tanggal peminjaman <em>*</em></label><input type="date" id="bookingDate" required><small class="field-error" id="dateError"></small></div>
+              <div class="form-field"><label for="startTime">Waktu mulai <em>*</em></label><select id="startTime" required><option value="">Pilih waktu mulai</option><option>08:00</option><option>09:00</option><option>10:00</option><option>11:00</option><option>12:00</option><option>13:00</option><option>14:00</option><option>15:00</option><option>16:00</option></select><small class="field-error" id="timeError"></small></div>
+              <div class="form-field"><label for="endTime">Waktu selesai <em>*</em></label><select id="endTime" required><option value="">Pilih waktu selesai</option><option>09:00</option><option>10:00</option><option>11:00</option><option>12:00</option><option>13:00</option><option>14:00</option><option>15:00</option><option>16:00</option><option>17:00</option></select><small class="field-error" id="endTimeError"></small></div>
+              <div class="form-field full-field"><label for="purpose">Keperluan peminjaman <em>*</em></label><textarea id="purpose" rows="3" placeholder="Jelaskan kegiatan yang akan dilaksanakan..." required></textarea><small class="field-error" id="purposeError"></small></div>
+            </div>
+            <div class="form-actions"><button type="reset" class="button button-outline">Reset Form</button><button type="submit" class="button button-dark">Kirim Pengajuan <span>→</span></button></div>
+            <p class="form-notice" id="formNotice" role="status" aria-live="polite"></p>
+          </form>
+          <aside class="panel form-aside"><div class="aside-icon">i</div><h3>Perhatikan sebelum mengirim</h3><ul><li>Pastikan data diri yang dimasukkan sudah benar.</li><li>Periksa kapasitas dan fasilitas ruang yang dipilih.</li><li>Pastikan jadwal tidak berbenturan dengan penggunaan lain.</li><li>Pengajuan pada website ini merupakan simulasi, bukan persetujuan resmi kampus.</li></ul><div class="aside-bottom"><b>Jam operasional</b><span>Senin – Jumat</span><strong>08.00 – 17.00 WIB</strong></div></aside>
+        </div>
+      </section>
+
+      <section class="page-section page-view" id="data-peminjaman" data-title="Data Peminjaman">
+        <div class="section-title-row"><div><p class="eyebrow">BOOKING RECORDS</p><h2>Data Peminjaman</h2><p class="muted">Daftar pengajuan yang tersimpan pada browser ini.</p></div><button class="button button-outline" id="clearBookings">Hapus Semua Data</button></div>
+        <div class="booking-success" id="bookingSuccess" role="status" aria-live="polite" hidden>
+          <span class="booking-success-icon" aria-hidden="true">✓</span>
+          <div><h3>Pengajuan berhasil dikirim</h3><p>Pengajuan sudah tersimpan di browser ini.</p><div class="booking-success-details"><span id="bookingSuccessRoom"></span><span id="bookingSuccessSchedule"></span><span>ID: <b id="bookingSuccessId"></b></span></div></div>
+        </div>
+        <div class="panel records-panel">
+          <div class="records-toolbar"><label class="search-box compact"><span>⌕</span><input type="search" id="bookingSearch" placeholder="Cari nama, ruang, atau kegiatan..." aria-label="Cari data peminjaman"></label><span class="record-count" id="recordCount">0 pengajuan</span></div>
+          <div class="table-wrap"><table><thead><tr><th>Nama Peminjam</th><th>Ruangan</th><th>Tanggal</th><th>Waktu</th><th>Keperluan</th><th>Aksi</th></tr></thead><tbody id="bookingTable"><tr><td colspan="6" class="empty-cell">Belum ada data peminjaman.</td></tr></tbody></table></div>
+        </div>
+      </section>
+
+      <section class="page-section page-view contact-section" id="kontak" data-title="Kontak">
+        <div class="contact-card"><div><p class="eyebrow">NEED ASSISTANCE?</p><h2>Butuh informasi lebih lanjut?</h2><p>Hubungi pengelola fasilitas kampus untuk informasi mengenai ruang kelas dan prosedur peminjaman resmi.</p></div><a class="button button-light" href="mailto:pengelola@kampus.ac.id">✉ Hubungi Pengelola</a></div>
+      </section>
+
+      <footer class="footer"><span>© 2026 ROOMIFY — Classroom Booking System</span><span>Website simulasi untuk proyek Pemrograman Web 1</span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
