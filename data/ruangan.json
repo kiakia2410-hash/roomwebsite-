@@ -1,0 +1,132 @@
+{
+  "rooms": [
+    {
+      "id": "R101",
+      "name": "Ruang Kelas 101",
+      "building": "Gedung A",
+      "floor": "Lantai 1",
+      "capacity": 30,
+      "facilities": [
+        "Proyektor",
+        "Papan tulis",
+        "AC"
+      ],
+      "status": "Tersedia"
+    },
+    {
+      "id": "R102",
+      "name": "Ruang Kelas 102",
+      "building": "Gedung A",
+      "floor": "Lantai 1",
+      "capacity": 45,
+      "facilities": [
+        "Proyektor",
+        "Papan tulis",
+        "AC",
+        "Audio"
+      ],
+      "status": "Tersedia"
+    },
+    {
+      "id": "R201",
+      "name": "Ruang Kelas 201",
+      "building": "Gedung A",
+      "floor": "Lantai 2",
+      "capacity": 60,
+      "facilities": [
+        "Proyektor",
+        "Papan tulis",
+        "AC"
+      ],
+      "status": "Tersedia"
+    },
+    {
+      "id": "R202",
+      "name": "Ruang Seminar 202",
+      "building": "Gedung A",
+      "floor": "Lantai 2",
+      "capacity": 80,
+      "facilities": [
+        "Proyektor",
+        "Sound system",
+        "AC"
+      ],
+      "status": "Tersedia"
+    },
+    {
+      "id": "R301",
+      "name": "Laboratorium Komputer",
+      "building": "Gedung B",
+      "floor": "Lantai 3",
+      "capacity": 35,
+      "facilities": [
+        "Komputer",
+        "Proyektor",
+        "AC"
+      ],
+      "status": "Tersedia"
+    },
+    {
+      "id": "R302",
+      "name": "Ruang Diskusi 302",
+      "building": "Gedung B",
+      "floor": "Lantai 3",
+      "capacity": 20,
+      "facilities": [
+        "Papan tulis",
+        "Meja diskusi"
+      ],
+      "status": "Tersedia"
+    }
+  ],
+  "schedules": [
+    {
+      "roomId": "R101",
+      "date": "2026-12-18",
+      "start": "09:00",
+      "end": "11:00",
+      "activity": "Perkuliahan",
+      "status": "Digunakan"
+    },
+    {
+      "roomId": "R102",
+      "date": "2026-12-18",
+      "start": "13:00",
+      "end": "15:00",
+      "activity": "Diskusi kelas",
+      "status": "Digunakan"
+    },
+    {
+      "roomId": "R201",
+      "date": "2026-12-18",
+      "start": "10:00",
+      "end": "12:00",
+      "activity": "Perkuliahan",
+      "status": "Digunakan"
+    },
+    {
+      "roomId": "R202",
+      "date": "2026-12-19",
+      "start": "08:00",
+      "end": "10:00",
+      "activity": "Seminar mahasiswa",
+      "status": "Digunakan"
+    },
+    {
+      "roomId": "R301",
+      "date": "2026-12-19",
+      "start": "13:00",
+      "end": "15:00",
+      "activity": "Praktikum",
+      "status": "Digunakan"
+    },
+    {
+      "roomId": "R302",
+      "date": "2026-12-20",
+      "start": "09:00",
+      "end": "10:00",
+      "activity": "Rapat organisasi",
+      "status": "Digunakan"
+    }
+  ]
+}
