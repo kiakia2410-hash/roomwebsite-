@@ -66,7 +66,7 @@ function renderRooms(roomData) {
 const card = $(`
   <article class="room-card">
     <div class="room-visual">
-      <img src="image/ruang${escapeHTML(room.id)}.jpg"
+      <img src="images/ruang${escapeHTML(room.id)}.jpg"
            alt="Foto ${escapeHTML(room.name)}">
       <small class="room-status">${escapeHTML(room.status)}</small>
     </div>
